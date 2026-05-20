@@ -1,0 +1,9 @@
+services:
+  down-detector-at-home:
+    build: .
+    container_name: down-detector-at-home
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./urls.txt:/app/urls.txt
